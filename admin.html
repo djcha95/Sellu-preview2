@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Sellu • Admin</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="header__top container">
+      <div class="header__left">
+        <button class="icon-btn" aria-label="홈으로" onclick="location.href='index.html'"><span class="icon">⌂</span></button>
+        <a class="logo" href="index.html">
+          <span class="logo__mark"></span>
+          <span class="logo__text">Sellu</span>
+          <span class="logo__sub">Admin</span>
+        </a>
+      </div>
+      <div class="header__right">
+        <button class="btn btn--secondary btn--sm" onclick="location.href='cart.html'">장바구니</button>
+      </div>
+    </div>
+
+    <nav class="tabs" aria-label="상단 탭">
+      <div class="tabs__wrap container">
+        <a class="tab" href="index.html">스토어홈</a>
+        <a class="tab" href="list.html">리스트</a>
+        <a class="tab" href="detail.html">상세</a>
+        <a class="tab" href="cart.html">장바구니</a>
+        <a class="tab" href="checkout.html">결제</a>
+        <a class="tab is-active" href="admin.html">관리자</a>
+        <span class="tab-indicator" aria-hidden="true"></span>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container admin">
+    <div class="admin-layout">
+      <aside class="admin-side" aria-label="관리자 사이드바">
+        <div class="brand">
+          <span class="mk"></span>
+          <span class="tx">Sellu Console</span>
+        </div>
+        <nav class="nav" aria-label="관리 메뉴">
+          <a href="#product">상품 등록/수정</a>
+          <a href="#orders">주문 리스트</a>
+          <a href="#policy">정책/공지</a>
+        </nav>
+      </aside>
+
+      <section class="card panel" id="product">
+        <h2>상품 등록/수정</h2>
+        <div class="form">
+          <div class="field">
+            <label for="pName">상품명</label>
+            <input id="pName" class="input" placeholder="예: 국내산 순살족발" />
+          </div>
+
+          <div class="row">
+            <div class="field">
+              <label for="pPrice">가격</label>
+              <input id="pPrice" class="input" placeholder="6490" />
+            </div>
+            <div class="field">
+              <label for="pStock">재고</label>
+              <input id="pStock" class="input" placeholder="50" />
+            </div>
+          </div>
+
+          <div class="row">
+            <div class="field">
+              <label for="pDeadline">마감</label>
+              <input id="pDeadline" class="input" placeholder="2026-01-09 23:00" />
+            </div>
+            <div class="field">
+              <label for="pShip">발송일</label>
+              <input id="pShip" class="input" placeholder="2026-01-16" />
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="pDesc">설명</label>
+            <textarea id="pDesc" class="textarea" placeholder="필수 정보 중심으로 간결하게"></textarea>
+          </div>
+
+          <div class="right">
+            <button class="btn btn--secondary" type="button">임시저장(더미)</button>
+            <button class="btn btn--primary" type="button">등록/수정(더미)</button>
+          </div>
+        </div>
+
+        <div class="hr"></div>
+
+        <h2 id="orders">주문 리스트</h2>
+        <table class="table" aria-label="주문 리스트 테이블">
+          <thead>
+            <tr>
+              <th>주문ID</th>
+              <th>상태</th>
+              <th>결제</th>
+              <th>송장</th>
+              <th>택배사</th>
+              <th>발송일</th>
+              <th>환불</th>
+              <th class="right">액션</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>#A10293<br><span class="meta">홍길동</span></td>
+              <td><span class="pill-status wait">상품준비중</span></td>
+              <td><span class="pill-status ok">결제완료</span></td>
+              <td><span class="meta">미입력</span></td>
+              <td><span class="meta">CJ</span></td>
+              <td><span class="meta">2026-01-16</span></td>
+              <td><span class="pill-status">해당없음</span></td>
+              <td class="right">
+                <button class="btn btn--ghost btn--xs js-open-invoice"
+                        data-order-id="#A10293"
+                        data-customer="홍길동"
+                        data-carrier="CJ"
+                        data-invoice="">
+                  송장 입력
+                </button>
+              </td>
+            </tr>
+
+            <tr>
+              <td>#A10280<br><span class="meta">김서연</span></td>
+              <td><span class="pill-status ok">발송완료</span></td>
+              <td><span class="pill-status ok">결제완료</span></td>
+              <td><code style="font-size:12px;">1234-5678-9012</code></td>
+              <td><span class="meta">한진</span></td>
+              <td><span class="meta">2026-01-15</span></td>
+              <td><span class="pill-status">해당없음</span></td>
+              <td class="right">
+                <button class="btn btn--ghost btn--xs js-open-invoice"
+                        data-order-id="#A10280"
+                        data-customer="김서연"
+                        data-carrier="HANJIN"
+                        data-invoice="1234-5678-9012">
+                  수정
+                </button>
+              </td>
+            </tr>
+
+            <tr>
+              <td>#A10211<br><span class="meta">이민수</span></td>
+              <td><span class="pill-status bad">취소</span></td>
+              <td><span class="pill-status bad">환불완료</span></td>
+              <td><span class="meta">—</span></td>
+              <td><span class="meta">—</span></td>
+              <td><span class="meta">—</span></td>
+              <td><span class="pill-status ok">완료</span></td>
+              <td class="right"><button class="btn btn--secondary btn--xs">상세(더미)</button></td>
+            </tr>
+          </tbody>
+        </table>
+
+        <div class="hr"></div>
+
+        <h2 id="policy">정책/공지(간단)</h2>
+        <p style="margin:0;color:var(--muted);font-size:13px;">
+          관리자 영역은 기능 중심의 절제된 톤으로 구성합니다. (다크 사이드바 + 라이트 콘텐츠)
+        </p>
+      </section>
+    </div>
+  </main>
+
+  <!-- Invoice Modal -->
+  <div id="invoiceModal" class="modal" aria-label="송장 입력 모달">
+    <div class="modal__backdrop js-close-modal"></div>
+    <div class="modal__panel">
+      <div class="modal__head">
+        <h3>송장 입력</h3>
+        <button class="icon-btn js-close-modal" aria-label="닫기"><span class="icon">✕</span></button>
+      </div>
+
+      <div class="modal__body">
+        <div class="pill">
+          <span class="label">주문ID</span>
+          <code id="mOrderId">—</code>
+        </div>
+        <div class="pill">
+          <span class="label">고객</span>
+          <code id="mCustomer">—</code>
+        </div>
+
+        <div class="field">
+          <label for="mCarrier">택배사</label>
+          <select id="mCarrier" class="select">
+            <option value="CJ">CJ대한통운</option>
+            <option value="HANJIN">한진택배</option>
+            <option value="LOTTE">롯데택배</option>
+            <option value="POST">우체국택배</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="mInvoice">송장번호</label>
+          <input id="mInvoice" class="input" placeholder="예: 1234-5678-9012" />
+        </div>
+
+        <button class="btn btn--ghost" type="button">배송조회 링크 테스트(더미)</button>
+      </div>
+
+      <div class="modal__foot">
+        <button class="btn btn--secondary js-close-modal" type="button">취소</button>
+        <button id="btnSaveInvoice" class="btn btn--primary" type="button">저장</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

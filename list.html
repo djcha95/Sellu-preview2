@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Sellu • List</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="overlay" class="overlay"></div>
+  <aside id="sidemenu" class="sidemenu" aria-label="사이드 메뉴">
+    <div class="sidemenu__head">
+      <div>
+        <div class="sidemenu__title">SELLU</div>
+        <div class="sidemenu__subtitle">프라이빗 멤버십 기반 프리미엄 커머스</div>
+      </div>
+      <button id="btnCloseMenu" class="icon-btn" aria-label="메뉴 닫기"><span class="icon">✕</span></button>
+    </div>
+    <div class="sidemenu__section">
+      <div class="sidemenu__label">서비스</div>
+      <div class="sidemenu__item" onclick="location.href='index.html'"><div class="icon">⌂</div><div><div class="sidemenu__item-title">스토어 홈</div><div class="sidemenu__item-desc">섹션별 추천</div></div></div>
+      <div class="sidemenu__item" onclick="location.href='cart.html'"><div class="icon">🛒</div><div><div class="sidemenu__item-title">장바구니</div><div class="sidemenu__item-desc">수량/정책 확인</div></div></div>
+      <div class="sidemenu__item" onclick="location.href='admin.html'"><div class="icon">⚙</div><div><div class="sidemenu__item-title">관리자</div><div class="sidemenu__item-desc">주문/송장</div></div></div>
+    </div>
+    <div class="sidemenu__foot">© 2026 SELLU • Static UX Mock</div>
+  </aside>
+
+  <header class="header">
+    <div class="header__top container">
+      <div class="header__left">
+        <button id="btnMenu" class="icon-btn" aria-label="메뉴 열기"><span class="icon">≡</span></button>
+        <a class="logo" href="index.html">
+          <span class="logo__mark"></span>
+          <span class="logo__text">Sellu</span>
+          <span class="logo__sub">Private Commerce</span>
+        </a>
+      </div>
+      <div class="header__right">
+        <button class="btn btn--primary btn--sm" onclick="location.href='cart.html'">예약/장바구니</button>
+      </div>
+    </div>
+
+    <nav class="tabs" aria-label="상단 탭">
+      <div class="tabs__wrap container">
+        <a class="tab" href="index.html">스토어홈</a>
+        <a class="tab is-active" href="list.html">오늘공구</a>
+        <a class="tab" href="list.html">내일픽업</a>
+        <a class="tab" href="list.html">추가공구</a>
+        <a class="tab" href="list.html">마지막찬스</a>
+        <a class="tab" href="list.html">기획전</a>
+        <span class="tab-indicator" aria-hidden="true"></span>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="page-banner">
+      <div class="page-banner__title">오늘공구</div>
+      <div class="page-banner__desc">정돈된 그리드, 과장 없는 가격 표기, 마감/발송 정보를 우선 노출합니다.</div>
+    </section>
+
+    <!-- Grid (structure kept: 2 cols mobile / 3 cols desktop + rank badge) -->
+    <section class="grid" aria-label="상품 그리드">
+      <a class="product-card" href="detail.html">
+        <span class="rank rank--gold">1</span>
+        <div class="product-card__top">
+          <span class="badge badge--premium">추천</span>
+          <span class="popularity">인기지수 824</span>
+        </div>
+        <div class="thumb"></div>
+        <div class="product-card__title">국내산 순살족발</div>
+        <div class="product-card__meta">
+          <span class="meta">입고 1/15(목)</span>
+          <span class="price">6,490<span class="won">원</span></span>
+        </div>
+      </a>
+
+      <a class="product-card" href="detail.html">
+        <span class="rank">2</span>
+        <div class="product-card__top">
+          <span class="badge">인기</span>
+          <span class="popularity">인기지수 427</span>
+        </div>
+        <div class="thumb"></div>
+        <div class="product-card__title">완도산 산모 미역</div>
+        <div class="product-card__meta">
+          <span class="meta">입고 1/14(수)</span>
+          <span class="price">8,900<span class="won">원</span></span>
+        </div>
+      </a>
+
+      <a class="product-card" href="detail.html">
+        <span class="rank">3</span>
+        <div class="product-card__top">
+          <span class="badge">스테디</span>
+          <span class="popularity">인기지수 250</span>
+        </div>
+        <div class="thumb"></div>
+        <div class="product-card__title">스타곱 소곱창</div>
+        <div class="product-card__meta">
+          <span class="meta">입고 1/12(화)</span>
+          <span class="price">6,900<span class="won">원</span></span>
+        </div>
+      </a>
+
+      <a class="product-card" href="detail.html">
+        <span class="rank">4</span>
+        <div class="product-card__top">
+          <span class="badge badge--info">신상품</span>
+          <span class="popularity">인기지수 172</span>
+        </div>
+        <div class="thumb"></div>
+        <div class="product-card__title">스타곱 소막창</div>
+        <div class="product-card__meta">
+          <span class="meta">입고 1/15(목)</span>
+          <span class="price">5,900<span class="won">원</span></span>
+        </div>
+      </a>
+
+      <a class="product-card" href="detail.html">
+        <span class="rank">5</span>
+        <div class="product-card__top">
+          <span class="badge badge--stock">마감임박</span>
+          <span class="popularity">마감 23:00</span>
+        </div>
+        <div class="thumb"></div>
+        <div class="product-card__title">숙성 치즈 플래터</div>
+        <div class="product-card__meta">
+          <span class="meta">발송 1/11(토)</span>
+          <span class="price">12,800<span class="won">원</span></span>
+        </div>
+      </a>
+
+      <a class="product-card" href="detail.html">
+        <span class="rank">6</span>
+        <div class="product-card__top">
+          <span class="badge">일반</span>
+          <span class="popularity">한정 30</span>
+        </div>
+        <div class="thumb"></div>
+        <div class="product-card__title">프리미엄 과일 세트</div>
+        <div class="product-card__meta">
+          <span class="meta">픽업 1/10(금)</span>
+          <span class="price">19,900<span class="won">원</span></span>
+        </div>
+      </a>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

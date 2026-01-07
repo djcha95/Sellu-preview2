@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Sellu • Checkout</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="header__top container">
+      <div class="header__left">
+        <button class="icon-btn" aria-label="장바구니로" onclick="location.href='cart.html'"><span class="icon">←</span></button>
+        <a class="logo" href="index.html">
+          <span class="logo__mark"></span>
+          <span class="logo__text">Sellu</span>
+          <span class="logo__sub">Checkout</span>
+        </a>
+      </div>
+      <div class="header__right">
+        <button class="btn btn--ghost btn--sm" onclick="location.href='index.html'">계속 쇼핑</button>
+      </div>
+    </div>
+
+    <nav class="tabs" aria-label="상단 탭">
+      <div class="tabs__wrap container">
+        <a class="tab" href="index.html">스토어홈</a>
+        <a class="tab" href="list.html">리스트</a>
+        <a class="tab" href="detail.html">상세</a>
+        <a class="tab" href="cart.html">장바구니</a>
+        <a class="tab is-active" href="checkout.html">결제</a>
+        <span class="tab-indicator" aria-hidden="true"></span>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container">
+    <div class="page-title">
+      <h1>주문/결제</h1>
+      <p>필수 정보 입력 후 결제를 진행합니다. (정적 시안)</p>
+    </div>
+
+    <section class="section" style="padding-top:0;">
+      <div class="policy-box">
+        <h3>마감 · 발송 · 환불 규정 요약</h3>
+        <ul>
+          <li>상품별 마감 이후 취소/환불 제한이 있을 수 있습니다.</li>
+          <li>부분취소/부분환불은 품절/옵션 단위로 처리될 수 있습니다.</li>
+          <li>배송 전 송장번호가 생성되며, 상세 화면에서 복사/조회 가능합니다.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:0;">
+      <div class="card panel">
+        <h2>주문자 정보</h2>
+        <div class="form">
+          <div class="row">
+            <div class="field">
+              <label for="buyerName">이름</label>
+              <input id="buyerName" class="input" placeholder="홍길동" />
+            </div>
+            <div class="field">
+              <label for="buyerPhone">연락처</label>
+              <input id="buyerPhone" class="input" placeholder="010-0000-0000" />
+            </div>
+          </div>
+          <div class="field">
+            <label for="buyerEmail">이메일(선택)</label>
+            <input id="buyerEmail" class="input" placeholder="example@domain.com" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:0;">
+      <div class="card panel">
+        <h2>배송지</h2>
+        <div class="form">
+          <div class="row">
+            <div class="field">
+              <label for="zip">우편번호</label>
+              <input id="zip" class="input" placeholder="00000" />
+            </div>
+            <div class="field">
+              <label>&nbsp;</label>
+              <button class="btn btn--secondary" type="button">주소 검색(더미)</button>
+            </div>
+          </div>
+          <div class="field">
+            <label for="addr1">주소</label>
+            <input id="addr1" class="input" placeholder="기본 주소" />
+          </div>
+          <div class="field">
+            <label for="addr2">상세 주소</label>
+            <input id="addr2" class="input" placeholder="동/호수 등" />
+          </div>
+          <div class="field">
+            <label for="req">요청사항</label>
+            <textarea id="req" class="textarea" placeholder="예: 문 앞에 놓아주세요(가능 범위 내)"></textarea>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:0;">
+      <div class="card panel">
+        <h2>결제수단</h2>
+
+        <div class="payments">
+          <div class="pay-grid">
+            <label class="pay-option">
+              <input type="radio" name="pay" checked />
+              <div>
+                <div class="t">카드 결제</div>
+                <div class="d">일반 카드 결제(더미 UI)</div>
+              </div>
+            </label>
+
+            <label class="pay-option">
+              <input type="radio" name="pay" />
+              <div>
+                <div class="t">간편결제</div>
+                <div class="d">네이버/카카오/토스(표시용)</div>
+              </div>
+            </label>
+          </div>
+
+          <div class="checks" aria-label="정책 동의">
+            <label class="check">
+              <input type="checkbox" checked />
+              <div>
+                (필수) 구매/환불 규정을 확인했습니다.
+                <span>마감 이후 취소 제한, 부분취소 규칙 포함</span>
+              </div>
+            </label>
+
+            <label class="check">
+              <input type="checkbox" />
+              <div>
+                (필수) 개인정보 처리에 동의합니다.
+                <span>주문/배송 처리 목적</span>
+              </div>
+            </label>
+
+            <label class="check">
+              <input type="checkbox" />
+              <div>
+                (선택) 마케팅 알림 수신에 동의합니다.
+                <span>신규 드롭/기획전 안내</span>
+              </div>
+            </label>
+          </div>
+
+          <div class="hr"></div>
+
+          <div class="summary__row muted"><span>소계</span><span><b id="sumSubtotal">15,390</b>원</span></div>
+          <div class="summary__row muted"><span>배송비</span><span>0원</span></div>
+          <div class="summary__row summary__total"><span>총 결제 금액</span><span><b id="sumTotal">15,390</b>원</span></div>
+
+          <button id="btnPay" class="btn btn--primary" type="button">결제/예약하기</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

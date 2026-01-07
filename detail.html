@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Sellu • Detail</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="header__top container">
+      <div class="header__left">
+        <button class="icon-btn" aria-label="뒤로가기" onclick="history.back()"><span class="icon">←</span></button>
+        <a class="logo" href="index.html">
+          <span class="logo__mark"></span>
+          <span class="logo__text">Sellu</span>
+          <span class="logo__sub">Product</span>
+        </a>
+      </div>
+      <div class="header__right">
+        <button class="btn btn--ghost btn--sm" onclick="location.href='cart.html'">장바구니</button>
+      </div>
+    </div>
+
+    <nav class="tabs" aria-label="상단 탭">
+      <div class="tabs__wrap container">
+        <a class="tab" href="index.html">스토어홈</a>
+        <a class="tab" href="list.html">리스트</a>
+        <a class="tab is-active" href="detail.html">상세</a>
+        <a class="tab" href="cart.html">장바구니</a>
+        <a class="tab" href="checkout.html">결제</a>
+        <span class="tab-indicator" aria-hidden="true"></span>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container detail">
+    <section class="gallery" aria-label="상품 이미지">
+      <div class="gallery__frame"></div>
+    </section>
+
+    <section class="card detail__info">
+      <div class="badge badge--premium">멤버십 혜택가</div>
+      <div class="detail__title">국내산 순살족발</div>
+      <div class="detail__sub">마감/발송 예정일/환불 규정을 명확히 안내합니다.</div>
+
+      <div class="detail__price">
+        <strong>6,490원</strong>
+        <span class="meta">마감 01/09(목) 23:00</span>
+      </div>
+
+      <div class="kv" aria-label="핵심 정보">
+        <div class="k">입고/픽업</div><div class="v">1/15(목) · 매장 픽업</div>
+        <div class="k">발송 예정</div><div class="v">필요 시 1/16(금) 순차 발송</div>
+        <div class="k">환불 규정</div><div class="v">마감 전 취소 가능 · 마감 후 불가(상품별 상이)</div>
+      </div>
+
+      <div class="form" aria-label="옵션 선택">
+        <div class="field">
+          <label for="opt">옵션</label>
+          <select id="opt" class="select">
+            <option>기본 (500g)</option>
+            <option>대용량 (1kg) +6,000원</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="note">요청사항</label>
+          <textarea id="note" class="textarea" placeholder="예: 수령 가능 시간, 포장 관련 요청(가능 범위 내)"></textarea>
+        </div>
+      </div>
+
+      <div class="hr"></div>
+      <div class="section__title" style="font-size:16px;">상세 설명</div>
+      <p style="margin:8px 0 0; color:var(--muted); font-size:13px;">
+        원산지/중량/보관법 등 필수 정보를 과장 없이 제공합니다. 이미지·문구는 시안용 더미입니다.
+      </p>
+
+      <!-- Shipping / invoice UI (new) -->
+      <div id="shipping" class="invoice">
+        <div class="section__title" style="font-size:16px;">배송/송장</div>
+        <div class="section__desc">주문 상세에서 상태 타임라인과 송장번호를 확인할 수 있습니다.</div>
+
+        <div class="timeline" aria-label="배송 상태 타임라인">
+          <span class="step is-done">결제완료</span>
+          <span class="step is-now">상품준비중</span>
+          <span class="step">발송완료</span>
+          <span class="step">배송중</span>
+          <span class="step">배송완료</span>
+        </div>
+
+        <div class="invoice__row">
+          <label style="font-size:12px;color:var(--muted);font-weight:650;">택배사</label>
+          <select class="select" aria-label="택배사 선택">
+            <option>CJ대한통운</option>
+            <option>한진택배</option>
+            <option>롯데택배</option>
+            <option>우체국택배</option>
+          </select>
+        </div>
+
+        <div class="invoice__inline">
+          <div class="pill" style="flex:1;">
+            <span class="label">송장번호</span>
+            <code id="invNo">1234-5678-9012</code>
+          </div>
+          <button class="btn btn--secondary btn--sm js-copy" data-copy-target="#invNo">복사</button>
+        </div>
+
+        <button class="btn btn--ghost" aria-label="배송조회 (더미)">배송조회</button>
+      </div>
+    </section>
+  </main>
+
+  <div class="sticky-cta">
+    <div class="container">
+      <div class="sticky-cta__summary">
+        <div class="t">총 결제 예정 금액</div>
+        <div class="p">6,490원</div>
+      </div>
+      <button class="btn btn--primary" onclick="location.href='cart.html'">장바구니 담기</button>
+      <button class="btn btn--secondary" onclick="location.href='checkout.html'">바로 결제</button>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

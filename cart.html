@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Sellu • Cart</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="header__top container">
+      <div class="header__left">
+        <button class="icon-btn" aria-label="홈으로" onclick="location.href='index.html'"><span class="icon">⌂</span></button>
+        <a class="logo" href="index.html">
+          <span class="logo__mark"></span>
+          <span class="logo__text">Sellu</span>
+          <span class="logo__sub">Cart</span>
+        </a>
+      </div>
+      <div class="header__right">
+        <button class="btn btn--primary btn--sm" onclick="location.href='checkout.html'">결제로 이동</button>
+      </div>
+    </div>
+
+    <nav class="tabs" aria-label="상단 탭">
+      <div class="tabs__wrap container">
+        <a class="tab" href="index.html">스토어홈</a>
+        <a class="tab" href="list.html">리스트</a>
+        <a class="tab" href="detail.html">상세</a>
+        <a class="tab is-active" href="cart.html">장바구니</a>
+        <a class="tab" href="checkout.html">결제</a>
+        <span class="tab-indicator" aria-hidden="true"></span>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container">
+    <div class="page-title">
+      <h1>장바구니</h1>
+      <p>옵션/수량 변경 후 결제를 진행하세요.</p>
+    </div>
+
+    <!-- Policy summary box (always visible in cart) -->
+    <section class="section" style="padding-top:0;">
+      <div class="policy-box">
+        <h3>마감 · 발송 · 환불 규정 요약</h3>
+        <ul>
+          <li>마감 시간 이후 취소/환불은 상품 정책에 따릅니다.</li>
+          <li>발송 예정일은 수급/물류 상황에 따라 조정될 수 있습니다.</li>
+          <li>부분취소/부분환불은 옵션/품절 상황에 따라 처리됩니다.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="cart-wrap">
+      <article class="card cart-item" data-unit-price="6490">
+        <div class="cart-item__img" aria-hidden="true"></div>
+        <div>
+          <div class="cart-item__title">국내산 순살족발</div>
+          <div class="cart-item__meta">옵션: 기본(500g) · 입고 1/15(목) · 마감 01/09 23:00</div>
+
+          <div class="cart-item__row">
+            <div class="qty" aria-label="수량 조절">
+              <button class="qty-minus" aria-label="수량 감소">−</button>
+              <input value="1" inputmode="numeric" aria-label="수량" />
+              <button class="qty-plus" aria-label="수량 증가">+</button>
+            </div>
+
+            <div class="cart-actions">
+              <button class="btn btn--ghost btn--sm" onclick="location.href='detail.html'">옵션 변경</button>
+              <button class="btn btn--secondary btn--sm js-remove">삭제</button>
+            </div>
+          </div>
+
+          <div class="cart-item__row">
+            <div class="meta">라인 금액</div>
+            <div class="price"><span class="js-line-price">6,490</span><span class="won">원</span></div>
+          </div>
+        </div>
+      </article>
+
+      <article class="card cart-item" data-unit-price="8900">
+        <div class="cart-item__img" aria-hidden="true"></div>
+        <div>
+          <div class="cart-item__title">완도산 산모 미역</div>
+          <div class="cart-item__meta">옵션: 기본 · 입고 1/14(수) · 마감 01/09 23:00</div>
+
+          <div class="cart-item__row">
+            <div class="qty">
+              <button class="qty-minus">−</button>
+              <input value="1" />
+              <button class="qty-plus">+</button>
+            </div>
+
+            <div class="cart-actions">
+              <button class="btn btn--ghost btn--sm" onclick="location.href='detail.html'">옵션 변경</button>
+              <button class="btn btn--secondary btn--sm js-remove">삭제</button>
+            </div>
+          </div>
+
+          <div class="cart-item__row">
+            <div class="meta">라인 금액</div>
+            <div class="price"><span class="js-line-price">8,900</span><span class="won">원</span></div>
+          </div>
+        </div>
+      </article>
+
+      <aside class="card summary" aria-label="결제 요약">
+        <div class="summary__row muted"><span>소계</span><span><b id="sumSubtotal">0</b>원</span></div>
+        <div class="summary__row muted"><span>배송비</span><span>0원</span></div>
+        <div class="summary__row muted"><span>수수료</span><span>0원</span></div>
+        <div class="summary__row summary__total"><span>총 결제 금액</span><span><b id="sumTotal">0</b>원</span></div>
+        <div class="hr"></div>
+        <button class="btn btn--primary" onclick="location.href='checkout.html'">결제하기</button>
+      </aside>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

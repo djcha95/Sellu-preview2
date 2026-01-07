@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Sellu • Home</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Side menu -->
+  <div id="overlay" class="overlay"></div>
+  <aside id="sidemenu" class="sidemenu" aria-label="사이드 메뉴">
+    <div class="sidemenu__head">
+      <div>
+        <div class="sidemenu__title">SELLU</div>
+        <div class="sidemenu__subtitle">프라이빗 멤버십 기반 프리미엄 커머스</div>
+      </div>
+      <button id="btnCloseMenu" class="icon-btn" aria-label="메뉴 닫기">
+        <span class="icon">✕</span>
+      </button>
+    </div>
+
+    <div class="sidemenu__section">
+      <div class="sidemenu__label">서비스</div>
+
+      <div class="sidemenu__item" onclick="location.href='home.html'">
+        <div class="icon">⌂</div>
+        <div>
+          <div class="sidemenu__item-title">스토어 홈</div>
+          <div class="sidemenu__item-desc">오늘의 픽과 섹션을 한 번에</div>
+        </div>
+      </div>
+
+      <div class="sidemenu__item" onclick="location.href='list.html'">
+        <div class="icon">▦</div>
+        <div>
+          <div class="sidemenu__item-title">상품 리스트</div>
+          <div class="sidemenu__item-desc">탭별 상품 그리드 보기</div>
+        </div>
+      </div>
+
+      <div class="sidemenu__item" onclick="location.href='cart.html'">
+        <div class="icon">🛒</div>
+        <div>
+          <div class="sidemenu__item-title">장바구니</div>
+          <div class="sidemenu__item-desc">수량/옵션 변경 및 정책 확인</div>
+        </div>
+      </div>
+
+      <div class="sidemenu__item" onclick="location.href='admin.html'">
+        <div class="icon">⚙</div>
+        <div>
+          <div class="sidemenu__item-title">관리자</div>
+          <div class="sidemenu__item-desc">상품/주문/송장 관리(더미)</div>
+        </div>
+      </div>
+
+      <div class="sidemenu__label">브랜드</div>
+      <div class="sidemenu__item">
+        <div class="icon">ⓘ</div>
+        <div>
+          <div class="sidemenu__item-title">Sellu 소개</div>
+          <div class="sidemenu__item-desc">절제된 고급, 투명한 정책, 신뢰 기반</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="sidemenu__foot">© 2026 SELLU • Static UX Mock</div>
+  </aside>
+
+  <!-- Header (2-row sticky) -->
+  <header class="header">
+    <div class="header__top container">
+      <div class="header__left">
+        <button id="btnMenu" class="icon-btn" aria-label="메뉴 열기">
+          <span class="icon">≡</span>
+        </button>
+        <a class="logo" href="home.html" aria-label="Sellu Home">
+          <span class="logo__mark" aria-hidden="true"></span>
+          <span class="logo__text">Sellu</span>
+          <span class="logo__sub">Private Commerce</span>
+        </a>
+      </div>
+      <div class="header__right">
+        <button class="btn btn--ghost btn--sm" onclick="location.href='admin.html'">Admin</button>
+        <button class="btn btn--primary btn--sm" onclick="location.href='cart.html'">예약/장바구니</button>
+      </div>
+    </div>
+
+    <nav class="tabs" aria-label="상단 탭">
+      <div class="tabs__wrap container">
+        <a class="tab is-active" href="home.html">스토어홈</a>
+        <a class="tab" href="list.html">내일픽업</a>
+        <a class="tab" href="list.html">오늘공구</a>
+        <a class="tab" href="list.html">추가공구</a>
+        <a class="tab" href="list.html">마지막찬스</a>
+        <a class="tab" href="list.html">기획전</a>
+        <a class="tab" href="list.html">후기</a>
+        <a class="tab" href="list.html">현장판매</a>
+        <span class="tab-indicator" aria-hidden="true"></span>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container">
+    <!-- Banner slider -->
+    <section class="banner" aria-label="프로모션 배너">
+      <div id="bannerTrack" class="banner__track">
+        <div class="banner__slide">
+          <div>
+            <span class="banner__chip">멤버십 프리오더 • 한정 수량</span>
+            <div class="banner__title"><span class="serif">Sellu</span> Signature Drop</div>
+            <div class="banner__text">온/오프라인 픽업 기반. 마감·발송·환불 규정을 투명하게 안내합니다.</div>
+            <button class="btn btn--primary banner__cta" onclick="location.href='detail.html'">혜택가로 예약하기</button>
+          </div>
+          <div class="banner__img" aria-hidden="true">Brand</div>
+        </div>
+
+        <div class="banner__slide" style="background:linear-gradient(135deg,#fff,#F3F7FF);">
+          <div>
+            <span class="banner__chip">프리미엄 기획전</span>
+            <div class="banner__title">Curated • Essentials</div>
+            <div class="banner__text">필수 품목을 ‘과장 없이’ 정확한 정보로 선별합니다.</div>
+            <button class="btn btn--secondary banner__cta" onclick="location.href='list.html'">기획전 보기</button>
+          </div>
+          <div class="banner__img" aria-hidden="true">Edit</div>
+        </div>
+
+        <div class="banner__slide" style="background:linear-gradient(135deg,#fff,#F7F7F7);">
+          <div>
+            <span class="banner__chip">배송/송장 안내</span>
+            <div class="banner__title">Order Tracking UI</div>
+            <div class="banner__text">주문 상세에서 상태 타임라인·송장 복사·배송조회(더미)를 제공합니다.</div>
+            <button class="btn btn--ghost banner__cta" onclick="location.href='detail.html#shipping'">확인하기</button>
+          </div>
+          <div class="banner__img" aria-hidden="true">Track</div>
+        </div>
+      </div>
+      <div class="dots" aria-label="배너 페이지네이션">
+        <span class="dot is-active" role="button" aria-label="1번 배너"></span>
+        <span class="dot" role="button" aria-label="2번 배너"></span>
+        <span class="dot" role="button" aria-label="3번 배너"></span>
+      </div>
+    </section>
+
+    <!-- Section: Today -->
+    <section class="section">
+      <div class="section__head">
+        <div>
+          <div class="section__title">오늘의 공구</div>
+          <div class="section__desc">오늘 새로 열린 공동구매</div>
+        </div>
+        <div class="section__actions">
+          <button class="btn btn--secondary btn--xs" onclick="location.href='list.html'">전체보기</button>
+        </div>
+      </div>
+
+      <div class="rail">
+        <a class="product-card" href="detail.html">
+          <div class="product-card__top">
+            <span class="badge badge--premium">추천</span>
+            <span class="popularity">인기지수 824</span>
+          </div>
+          <div class="thumb"></div>
+          <div class="product-card__title">국내산 순살족발</div>
+          <div class="product-card__meta">
+            <span class="meta">입고 1/15(목)</span>
+            <span class="price">6,490<span class="won">원</span></span>
+          </div>
+        </a>
+
+        <a class="product-card" href="detail.html">
+          <div class="product-card__top">
+            <span class="badge">인기</span>
+            <span class="popularity">인기지수 427</span>
+          </div>
+          <div class="thumb"></div>
+          <div class="product-card__title">완도산 산모 미역</div>
+          <div class="product-card__meta">
+            <span class="meta">입고 1/14(수)</span>
+            <span class="price">8,900<span class="won">원</span></span>
+          </div>
+        </a>
+
+        <a class="product-card" href="detail.html">
+          <div class="product-card__top">
+            <span class="badge">스테디</span>
+            <span class="popularity">인기지수 250</span>
+          </div>
+          <div class="thumb"></div>
+          <div class="product-card__title">스타곱 소곱창</div>
+          <div class="product-card__meta">
+            <span class="meta">입고 1/12(화)</span>
+            <span class="price">6,900<span class="won">원</span></span>
+          </div>
+        </a>
+
+        <a class="product-card" href="detail.html">
+          <div class="product-card__top">
+            <span class="badge badge--info">신상품</span>
+            <span class="popularity">인기지수 172</span>
+          </div>
+          <div class="thumb"></div>
+          <div class="product-card__title">스타곱 소막창</div>
+          <div class="product-card__meta">
+            <span class="meta">입고 1/15(목)</span>
+            <span class="price">5,900<span class="won">원</span></span>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <!-- Section: Tomorrow pickup -->
+    <section class="section">
+      <div class="section__head">
+        <div>
+          <div class="section__title">내일 픽업 가능</div>
+          <div class="section__desc">내일 바로 받을 수 있는 상품</div>
+        </div>
+        <div class="section__actions">
+          <button class="btn btn--secondary btn--xs" onclick="location.href='list.html'">전체보기</button>
+        </div>
+      </div>
+
+      <div class="rail">
+        <a class="product-card" href="detail.html">
+          <div class="product-card__top">
+            <span class="badge badge--premium">멤버십</span>
+            <span class="popularity">인기지수 3,318</span>
+          </div>
+          <div class="thumb"></div>
+          <div class="product-card__title">히알루론산 크림 (에센셜)</div>
+          <div class="product-card__meta">
+            <span class="meta">픽업 1/10(금)</span>
+            <span class="price">2,990<span class="won">원</span></span>
+          </div>
+        </a>
+
+        <a class="product-card" href="detail.html">
+          <div class="product-card__top">
+            <span class="badge badge--stock">마감임박</span>
+            <span class="popularity">잔여 3</span>
+          </div>
+          <div class="thumb"></div>
+          <div class="product-card__title">프리미엄 과일 세트</div>
+          <div class="product-card__meta">
+            <span class="meta">픽업 1/10(금)</span>
+            <span class="price">19,900<span class="won">원</span></span>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <!-- Section: Last chance -->
+    <section class="section">
+      <div class="section__head">
+        <div>
+          <div class="section__title">마지막 찬스</div>
+          <div class="section__desc">재고 3개 이하 · 놓치면 종료</div>
+        </div>
+        <div class="section__actions">
+          <button class="btn btn--secondary btn--xs" onclick="location.href='list.html'">전체보기</button>
+        </div>
+      </div>
+
+      <div class="rail">
+        <a class="product-card" href="detail.html">
+          <div class="product-card__top">
+            <span class="badge badge--stock">재고 2</span>
+            <span class="popularity">마감 23:00</span>
+          </div>
+          <div class="thumb"></div>
+          <div class="product-card__title">숙성 치즈 플래터</div>
+          <div class="product-card__meta">
+            <span class="meta">발송 1/11(토)</span>
+            <span class="price">12,800<span class="won">원</span></span>
+          </div>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
